@@ -8,9 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=ECE+Undergraduate+at+RVCE;Aspiring+VLSI+%26+Semiconductor+Engineer;RTL+Design+%7C+Verilog+%7C+FPGA;Embedded+Systems+%7C+AI%2FML;Secure+Automotive+OTA+Hardware+Design" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rohith-ramakrishna&label=Profile%20Views&color=00F7FF&style=flat" alt="Profile Views" />
-</p>
 
 ---
 
